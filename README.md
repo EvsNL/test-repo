@@ -14,3 +14,6 @@ Mobile-first HTML/CSS/JavaScript. Geen buildstap.
 
 ## Controle
 JavaScript syntax gecontroleerd; live API, camera en installatie niet op een echt toestel getest.
+
+## Versie 2.1
+Tracklists toevoegen en bewerken, Discogs-trackimport, BPM per track, uitklapbare tracklists en zoeken op tracktitel. Oude records zonder tracklist blijven bruikbaar. Exporteer eerst een back-up en vervang alle bestanden op dezelfde hostinglocatie. De opslagkey blijft gelijk. Geneste Discogs-tracks worden afgevlakt; groepskoppen worden niet bewaard.
